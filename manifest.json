@@ -1,0 +1,10 @@
+{
+    "app_id":  "APIPROXYHUB",
+    "version":  "2.3.15",
+    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.15/DrNam_ApiProxy_Hub_v2.3.15.exe",
+    "file_name":  "DrNam_ApiProxy_Hub_v2.3.15.exe",
+    "size":  1748514,
+    "released_at":  "2026-12-14T15:21:51Z",
+    "changelog":  "Nang cap Grok CLI chinh chu (@xai-official/grok \u003e= 1.0): sua triet de loi 403 client_not_allowed (thay the @vibe-kit/grok-cli cu), ghi chuan ~/.grok/config.toml (api_backend=responses, support_permission=false), chay native ACP stdio trong Desktop AI Studio ho tro gui anh multimodal, canh bao ban cu trong Environment Checker va tu dong tach kenh loi cho HTTP 5xx + Grok sticky headers.",
+    "sha256":  "b28f3f669cf97963371144d902e918c9a6c92122e47e0719024d533ffca8de74"
+}
