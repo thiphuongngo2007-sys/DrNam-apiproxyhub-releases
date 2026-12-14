@@ -1,10 +1,10 @@
 {
     "app_id":  "APIPROXYHUB",
-    "version":  "2.3.16",
-    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.16/DrNam_ApiProxy_Hub_v2.3.16.exe",
-    "file_name":  "DrNam_ApiProxy_Hub_v2.3.16.exe",
+    "version":  "2.3.17",
+    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.17/DrNam_ApiProxy_Hub_v2.3.17.exe",
+    "file_name":  "DrNam_ApiProxy_Hub_v2.3.17.exe",
     "size":  1748514,
-    "released_at":  "2026-12-14T15:36:17Z",
-    "changelog":  "Sua triet de loi \u0027Internal error: unknown variant response.metadata\u0027 sau moi luot tra loi cua Grok CLI chinh chu: bo sung bo loc SSE khong do tre trong ProxyEngine (loai bo su kien response.metadata khong chuan OpenAI tu relay, giu tron 49 su kien chuan OpenAI Responses) va hien thi chi tiet loi cu the trong Grok Studio.",
-    "sha256":  "424b00490da5e1cb6008e6532d2ad2d3422e0b99e86864b10b978c544c5aaddc"
+    "released_at":  "2026-12-14T15:44:41Z",
+    "changelog":  "Lam sach nhat ky \u0026 toi uu Grok CLI Studio: tat cac tool media gan cung xAI (image_gen, video_gen, image_to_video, reference_to_video trong ~/.grok/config.toml \u0026 ENV) de Grok tu goi skill ai-media-studio qua Proxy/AP va an log rac model_id=grok-4.6 tu nen.",
+    "sha256":  "7c1cb448724ab61681ba75b2b06abbe174b69633fa9e7d5012dc75a74adea187"
 }
