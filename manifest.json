@@ -1,10 +1,11 @@
 {
+    "updated_at":  "2026-12-15T08:55:52Z",
+    "version":  "2.3.21",
+    "file_name":  "DrNam_ApiProxy_Hub_v2.3.21.exe",
+    "edition":  "full_hub",
     "app_id":  "APIPROXYHUB",
-    "version":  "2.3.20",
-    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.20/DrNam_ApiProxy_Hub_v2.3.20.exe",
-    "file_name":  "DrNam_ApiProxy_Hub_v2.3.20.exe",
-    "size":  1752610,
-    "released_at":  "2026-12-15T06:39:05Z",
-    "changelog":  "Dua bang Nhat ky Hoat dong \u0026 AI Doctor trong Desktop AI Studio sang BEN PHAI (mac dinh 3 cot: Lich su | Khung chat cao full 100% | Nhat ky ben phai co WordWrap \u0026 thanh keo gian), kem nut chuyen nhanh [Dưới / Phải] va tu nho vi tri + kich thuoc.",
-    "sha256":  "5e518d0f6435a67361aa75482780e316b38c97d38f2a535cffc74ecdfaf768e9"
+    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.21/DrNam_ApiProxy_Hub_v2.3.21.exe",
+    "sha256":  "02d2941c3face89504fe330b78898d21c7b03f1cd65e936e52192834b705f893",
+    "file_size":  1756706,
+    "changelog":  "Ra mắt song song bản Dr.Nam ZCode Pro Mini (chia sẻ cộng đồng): tập trung 100% ZCode (:8193) + ZCode Desktop Studio + Kho AP \u0026 Sync Token + Skill Hub ZCode + Kiểm tra máy 8 hạng mục, dùng chung lõi Core OTA với ApiProxy Hub gốc nên tự động cập nhật song song mỗi khi bản gốc nâng cấp."
 }
