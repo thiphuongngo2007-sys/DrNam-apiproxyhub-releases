@@ -1,11 +1,11 @@
 {
-    "updated_at":  "2026-12-15T10:35:29Z",
-    "version":  "2.3.22",
-    "file_name":  "DrNam_ZCode_Pro_Mini_v2.3.22.exe",
+    "updated_at":  "2026-12-15T11:21:50Z",
+    "version":  "2.3.23",
+    "file_name":  "DrNam_ZCode_Pro_Mini_v2.3.23.exe",
     "edition":  "mini_zcode",
     "app_id":  "APIPROXYHUB",
-    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.22/DrNam_ZCode_Pro_Mini_v2.3.22.exe",
-    "sha256":  "ad052037b126ec8103b90e93b49ebaaacff50841591f3e175483f1b6c5f1f7a0",
-    "file_size":  1756718,
-    "changelog":  "Sửa bộ kiểm tra VS Code Extensions AI nhận diện GitHub Copilot tích hợp sẵn trên VS Code 1.150+ (đạt đủ 5/5 \u0026 20/20, không còn lỗi hạ cấp khi cài tự động), hỗ trợ VS Code cài ở Program Files; đồng bộ phát hành song song Full Hub \u0026 ZCode Pro Mini v2.3.22."
+    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.23/DrNam_ZCode_Pro_Mini_v2.3.23.exe",
+    "sha256":  "9d96baa0106fb413620f07f7a5d702ee762a8cc9104d8e0ff7dfe483bec35399",
+    "file_size":  1764910,
+    "changelog":  "Thêm nút [💬 Test Chat] ở cả từng Tab IDE/CLI lẫn Kho AP \u0026 Key: tự Ping kiểm tra chat thật ngay khi mở (/v1/responses \u0026 /v1/chat/completions), stream chữ trực tiếp, chẩn đoán lỗi 503/403/401/404/429 tiếng Việt, chuyển đổi Gọi thẳng AP / Qua Proxy cục bộ, chat tự do nhiều lượt và Test Chat hàng loạt toàn bộ Key."
 }
