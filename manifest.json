@@ -1,10 +1,10 @@
 {
     "app_id":  "APIPROXYHUB",
-    "version":  "2.3.18",
-    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.18/DrNam_ApiProxy_Hub_v2.3.18.exe",
-    "file_name":  "DrNam_ApiProxy_Hub_v2.3.18.exe",
+    "version":  "2.3.19",
+    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.19/DrNam_ApiProxy_Hub_v2.3.19.exe",
+    "file_name":  "DrNam_ApiProxy_Hub_v2.3.19.exe",
     "size":  1748514,
-    "released_at":  "2026-12-14T16:03:18Z",
-    "changelog":  "Sua triet de loi treo khi Grok CLI goi tool read_file / write / bash: dat ACP clientCapabilities fs=false \u0026 terminal=false de grok.exe tu thuc thi doc/ghi file \u0026 lenh native trong Rust khong cho RPC phan hoi tu Studio, kem lop chong treo fallback cho moi server-to-client RPC.",
-    "sha256":  "bc23034a882301f715ee68f65fd01379e2880cbb165f6329cbbb231a6696f514"
+    "released_at":  "2026-12-15T00:00:49Z",
+    "changelog":  "Tat han 2 tac vu nen thua cua Grok CLI (turn_summary=false, title_refresh=false trong ~/.grok/config.toml \u0026 ENV): cham dut tinh trang Grok ban ngam request turn-summary khong kem tool gay loi 403 sau moi luot tra loi, tiet kiem key va giu ty le Prompt Cache 100%.",
+    "sha256":  "774a9a2477d23bdf8c4a910b87981f120cebbe53b007c84b71922a6c3f42d619"
 }
