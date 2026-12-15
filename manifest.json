@@ -1,11 +1,11 @@
 {
-    "updated_at":  "2026-12-15T08:55:52Z",
-    "version":  "2.3.21",
-    "file_name":  "DrNam_ApiProxy_Hub_v2.3.21.exe",
+    "updated_at":  "2026-12-15T10:35:29Z",
+    "version":  "2.3.22",
+    "file_name":  "DrNam_ApiProxy_Hub_v2.3.22.exe",
     "edition":  "full_hub",
     "app_id":  "APIPROXYHUB",
-    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.21/DrNam_ApiProxy_Hub_v2.3.21.exe",
-    "sha256":  "02d2941c3face89504fe330b78898d21c7b03f1cd65e936e52192834b705f893",
+    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.22/DrNam_ApiProxy_Hub_v2.3.22.exe",
+    "sha256":  "f2530b7ab8f48b31144c87da154548e039dca453dce99cf3cf09fe27145d1536",
     "file_size":  1756706,
-    "changelog":  "Ra mắt song song bản Dr.Nam ZCode Pro Mini (chia sẻ cộng đồng): tập trung 100% ZCode (:8193) + ZCode Desktop Studio + Kho AP \u0026 Sync Token + Skill Hub ZCode + Kiểm tra máy 8 hạng mục, dùng chung lõi Core OTA với ApiProxy Hub gốc nên tự động cập nhật song song mỗi khi bản gốc nâng cấp."
+    "changelog":  "Sửa bộ kiểm tra VS Code Extensions AI nhận diện GitHub Copilot tích hợp sẵn trên VS Code 1.150+ (đạt đủ 5/5 \u0026 20/20, không còn lỗi hạ cấp khi cài tự động), hỗ trợ VS Code cài ở Program Files; đồng bộ phát hành song song Full Hub \u0026 ZCode Pro Mini v2.3.22."
 }
