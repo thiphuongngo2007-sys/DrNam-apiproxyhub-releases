@@ -1,11 +1,11 @@
 {
-    "updated_at":  "2026-12-15T11:21:50Z",
-    "version":  "2.3.23",
-    "file_name":  "DrNam_ApiProxy_Hub_v2.3.23.exe",
+    "updated_at":  "2026-12-15T23:52:34Z",
+    "version":  "2.3.24",
+    "file_name":  "DrNam_ApiProxy_Hub_v2.3.24.exe",
     "edition":  "full_hub",
     "app_id":  "APIPROXYHUB",
-    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.23/DrNam_ApiProxy_Hub_v2.3.23.exe",
-    "sha256":  "92e2e3890eaae08e9cce739c6b5595e6d189b6e6d8cc90b18232d3cd234167b0",
-    "file_size":  1764898,
-    "changelog":  "Thêm nút [💬 Test Chat] ở cả từng Tab IDE/CLI lẫn Kho AP \u0026 Key: tự Ping kiểm tra chat thật ngay khi mở (/v1/responses \u0026 /v1/chat/completions), stream chữ trực tiếp, chẩn đoán lỗi 503/403/401/404/429 tiếng Việt, chuyển đổi Gọi thẳng AP / Qua Proxy cục bộ, chat tự do nhiều lượt và Test Chat hàng loạt toàn bộ Key."
+    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.24/DrNam_ApiProxy_Hub_v2.3.24.exe",
+    "sha256":  "7b584fffd6232207282fa6a779718ae3d7b94374f7f8da327f0704dba68e1e7b",
+    "file_size":  1768994,
+    "changelog":  "Tách biệt 100% thông số riêng từng Tab (Server URL, Model, Giao thức, Thoại/Model, AI Tự Sửa 4xx, Effort, Xoay Key, kết quả AI Tự Dò \u0026 Bơm Model) — chỉnh 1 tab không bao giờ làm thay đổi các tab khác dùng chung AP; bỏ tự động chạy proxy sau khi bấm AI Tự Dò / Bơm Cài Đặt (khi tắt Mở IDE luôn) và bỏ tự chạy Ping khi vừa mở cửa sổ Test Chat."
 }
