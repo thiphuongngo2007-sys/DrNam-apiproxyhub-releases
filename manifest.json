@@ -1,11 +1,11 @@
 {
-    "updated_at":  "2026-12-16T09:27:14Z",
-    "version":  "2.3.27",
-    "file_name":  "DrNam_ApiProxy_Hub_v2.3.27.exe",
+    "updated_at":  "2026-12-16T12:27:16Z",
+    "version":  "2.3.28",
+    "file_name":  "DrNam_ApiProxy_Hub_v2.3.28.exe",
     "edition":  "full_hub",
     "app_id":  "APIPROXYHUB",
-    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.27/DrNam_ApiProxy_Hub_v2.3.27.exe",
-    "sha256":  "b574d1808958955f03a2bf45ff50d0842f76cfab774098da5fcf36bf68e270fc",
-    "file_size":  1781282,
-    "changelog":  "Nâng cấp Kho Skill (A1–A3): thêm đích Grok CLI (~/.grok/skills), Nhập/Xuất file .zip (tự bỏ qua skill nội bộ), nút Tải gói Skill chuẩn 1-click (48 skill công khai), tick chọn từng skill, ô tìm kiếm, preset tiết kiệm token (Văn phòng \u0026 AI / Cloudflare) và nút Gỡ skill bỏ tick khỏi IDE; bổ sung 5 skill tiếng Việt dễ nhớ (soan-van-ban, doi-chieu-so-lieu, tom-tat-y-khoa, soat-loi-tieng-viet, viet-tin-nhan)."
+    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.28/DrNam_ApiProxy_Hub_v2.3.28.exe",
+    "sha256":  "85ebd37b00667f2ae2d6d0ef72ad5b6a565cad1abfa29ac886effb5fd0af0da9",
+    "file_size":  1793570,
+    "changelog":  "Thêm khung trình duyệt web tích hợp chia đôi (🌐 Web) ngay bên trong cửa sổ Dr.Nam AI Studio (Full Hub \u0026 ZCode Pro Mini): dùng Edge WebView2 riêng (không bị chặn X-Frame-Options, hỗ trợ đăng nhập/2FA/video 60fps, tự thu gọn log xuống dưới khi màn hẹp, giữ phiên khi ẩn), mở cổng CDP nội bộ 127.0.0.1 tách biệt hoàn toàn với khung chat và tự truyền DRNAM_BROWSER_CDP_URL + API /api/browser/open cho AI (ZCode, Grok CLI, OMP, Pi, OpenCode) thao tác live cùng người dùng qua skill dieu-khien-web mà không chiếm màn hình hay cướp chuột."
 }
