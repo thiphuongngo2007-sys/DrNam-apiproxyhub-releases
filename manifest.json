@@ -1,11 +1,11 @@
 {
-    "updated_at":  "2026-12-16T07:28:58Z",
-    "version":  "2.3.26",
-    "file_name":  "DrNam_ApiProxy_Hub_v2.3.26.exe",
+    "updated_at":  "2026-12-16T09:27:14Z",
+    "version":  "2.3.27",
+    "file_name":  "DrNam_ApiProxy_Hub_v2.3.27.exe",
     "edition":  "full_hub",
     "app_id":  "APIPROXYHUB",
-    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.26/DrNam_ApiProxy_Hub_v2.3.26.exe",
-    "sha256":  "0a81609fc2191fa147957c78b02638ae175b5f8c03284040768f00b28c235fae",
-    "file_size":  1773090,
-    "changelog":  "Thêm menu chuột phải trên Danh sách AP (Server) để chuyển đồng bộ hàng loạt sang TẤT CẢ Tab, chọn nhiều Tab theo nhóm (AI Studio / IDE VS Code), gán nhanh 1 Tab (có đánh dấu ✓), Test Chat / Bật-Tắt / Nhân bản / Xóa AP; bổ sung luôn chuột phải trực tiếp trên bảng Key để chuyển Tab/AP tức thì."
+    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.27/DrNam_ApiProxy_Hub_v2.3.27.exe",
+    "sha256":  "b574d1808958955f03a2bf45ff50d0842f76cfab774098da5fcf36bf68e270fc",
+    "file_size":  1781282,
+    "changelog":  "Nâng cấp Kho Skill (A1–A3): thêm đích Grok CLI (~/.grok/skills), Nhập/Xuất file .zip (tự bỏ qua skill nội bộ), nút Tải gói Skill chuẩn 1-click (48 skill công khai), tick chọn từng skill, ô tìm kiếm, preset tiết kiệm token (Văn phòng \u0026 AI / Cloudflare) và nút Gỡ skill bỏ tick khỏi IDE; bổ sung 5 skill tiếng Việt dễ nhớ (soan-van-ban, doi-chieu-so-lieu, tom-tat-y-khoa, soat-loi-tieng-viet, viet-tin-nhan)."
 }
