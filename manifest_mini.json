@@ -1,11 +1,11 @@
 {
-    "updated_at":  "2026-12-15T23:52:34Z",
-    "version":  "2.3.24",
-    "file_name":  "DrNam_ZCode_Pro_Mini_v2.3.24.exe",
+    "updated_at":  "2026-12-16T07:19:37Z",
+    "version":  "2.3.25",
+    "file_name":  "DrNam_ZCode_Pro_Mini_v2.3.25.exe",
     "edition":  "mini_zcode",
     "app_id":  "APIPROXYHUB",
-    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.24/DrNam_ZCode_Pro_Mini_v2.3.24.exe",
-    "sha256":  "355d20e3cd9053e5e12304460350b084f5f3b0921245c03f988ef8f727158dfa",
-    "file_size":  1769006,
-    "changelog":  "Tách biệt 100% thông số riêng từng Tab (Server URL, Model, Giao thức, Thoại/Model, AI Tự Sửa 4xx, Effort, Xoay Key, kết quả AI Tự Dò \u0026 Bơm Model) — chỉnh 1 tab không bao giờ làm thay đổi các tab khác dùng chung AP; bỏ tự động chạy proxy sau khi bấm AI Tự Dò / Bơm Cài Đặt (khi tắt Mở IDE luôn) và bỏ tự chạy Ping khi vừa mở cửa sổ Test Chat."
+    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.25/DrNam_ZCode_Pro_Mini_v2.3.25.exe",
+    "sha256":  "aba0cd92482e19cd406e9d1fa7fa1ea83549c75ccda850e6e2b9bb4cedb845c5",
+    "file_size":  1773102,
+    "changelog":  "Nâng cấp nút [🏷️ Chuyển Tab] trong Kho AP \u0026 Key: chuyển đồng bộ trọn bộ (Key + tự cập nhật nhãn theo Tab mới + tự gán AP \u0026 đồng bộ URL/Model/Protocol xuống Tab đích); bổ sung [📦 Chuyển sang AP khác] \u0026 [➕ Tách thành AP mới]; khi bấm [💾 Lưu AP] hỏi đồng bộ xuống các tab đang có ghi đè riêng."
 }
