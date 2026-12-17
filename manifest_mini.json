@@ -1,11 +1,11 @@
 {
-    "updated_at":  "2026-12-16T12:27:16Z",
-    "version":  "2.3.28",
-    "file_name":  "DrNam_ZCode_Pro_Mini_v2.3.28.exe",
+    "updated_at":  "2026-12-17T01:03:53Z",
+    "version":  "2.3.29",
+    "file_name":  "DrNam_ZCode_Pro_Mini_v2.3.29.exe",
     "edition":  "mini_zcode",
     "app_id":  "APIPROXYHUB",
-    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.28/DrNam_ZCode_Pro_Mini_v2.3.28.exe",
-    "sha256":  "18b5026c14e3b3f4c36fe112797ac42ee42ee5514caed701322eff0a09591851",
+    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.29/DrNam_ZCode_Pro_Mini_v2.3.29.exe",
+    "sha256":  "4c0f07aee632e86b49de6a037cf2be7d7ca1b0e4a544cc3823589d23a1a5088e",
     "file_size":  1793582,
-    "changelog":  "Thêm khung trình duyệt web tích hợp chia đôi (🌐 Web) ngay bên trong cửa sổ Dr.Nam AI Studio (Full Hub \u0026 ZCode Pro Mini): dùng Edge WebView2 riêng (không bị chặn X-Frame-Options, hỗ trợ đăng nhập/2FA/video 60fps, tự thu gọn log xuống dưới khi màn hẹp, giữ phiên khi ẩn), mở cổng CDP nội bộ 127.0.0.1 tách biệt hoàn toàn với khung chat và tự truyền DRNAM_BROWSER_CDP_URL + API /api/browser/open cho AI (ZCode, Grok CLI, OMP, Pi, OpenCode) thao tác live cùng người dùng qua skill dieu-khien-web mà không chiếm màn hình hay cướp chuột."
+    "changelog":  "Sửa AI Tự Dò Server (AI PROBE): in rõ mã HTTP, thời gian phản hồi và nội dung lỗi thật (thay vì ghi chung chung \u0027chậm/không phản hồi\u0027); gỡ giới hạn chỉ thử 6 model để quét đủ các model chat (bỏ qua model ảnh/âm thanh/video khi ping); dừng sớm thông minh khi gặp 401/403 chặn probe toàn cục hoặc 5 lỗi 5xx/timeout liên tiếp; chỉ chuyển sang /v1/chat/completions khi thật sự không có /v1/responses; đổi User-Agent probe sang DrNam-ApiProxy-Hub/2.3.29."
 }
