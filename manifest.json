@@ -1,11 +1,11 @@
 {
-    "updated_at":  "2026-12-17T01:03:53Z",
-    "version":  "2.3.29",
-    "file_name":  "DrNam_ApiProxy_Hub_v2.3.29.exe",
+    "updated_at":  "2026-12-17T14:45:16Z",
+    "version":  "2.3.30",
+    "file_name":  "DrNam_ApiProxy_Hub_v2.3.30.exe",
     "edition":  "full_hub",
     "app_id":  "APIPROXYHUB",
-    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.29/DrNam_ApiProxy_Hub_v2.3.29.exe",
-    "sha256":  "b679361844c6066bdce07d94dc135d6d0116018402042857ceb5be61f65cea91",
-    "file_size":  1793570,
-    "changelog":  "Sửa AI Tự Dò Server (AI PROBE): in rõ mã HTTP, thời gian phản hồi và nội dung lỗi thật (thay vì ghi chung chung \u0027chậm/không phản hồi\u0027); gỡ giới hạn chỉ thử 6 model để quét đủ các model chat (bỏ qua model ảnh/âm thanh/video khi ping); dừng sớm thông minh khi gặp 401/403 chặn probe toàn cục hoặc 5 lỗi 5xx/timeout liên tiếp; chỉ chuyển sang /v1/chat/completions khi thật sự không có /v1/responses; đổi User-Agent probe sang DrNam-ApiProxy-Hub/2.3.29."
+    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.30/DrNam_ApiProxy_Hub_v2.3.30.exe",
+    "sha256":  "d27b2b3a34db20c9ec31c1f1f827cb5b1ce9aa6f45738dee033343e83f5dff43",
+    "file_size":  1801762,
+    "changelog":  "Nâng cấp luồng Tạo Ảnh/Video 2 tầng tự động (Hướng 3) cho Full Hub \u0026 ZCode Pro Mini:\n- Khung 🌐 Web trong AI Studio thêm đổi Profile tài khoản (👤 Acc 1..5 tách biệt hoàn toàn cookie đăng nhập Gemini Pro/Ultra \u0026 Muse.AI), nút mở nhanh ✨ Gemini / 🎬 Flow / 🎨 Muse.AI / 🧪 AI Studio, và tự động chuyển mọi file tải về vào \u003cthư mục dự án\u003e\\media_inbox\\ kèm nút 📥 Inbox + biến môi trường DRNAM_MEDIA_INBOX_DIR.\n- Skill ai-media-studio (media_tool.py) hỗ trợ trực tiếp Google Gemini API chính chủ (gemini-*-image, Imagen, Veo, xoay nhiều key qua GEMINI_API_KEY hoặc AP generativelanguage.googleapis.com trong Kho AP), tự xoay dự phòng qua nhiều AP ảnh/video khi AP chính báo 403, và tự chuyển tiếp mượt sang khung 🌐 Web (--web-fallback, web-request, watch-inbox, tự tạo media_brief.html có nút Copy Prompt 1 chạm và tự hứng file tải về lắp vào dự án)."
 }
