@@ -1,11 +1,11 @@
 {
-    "updated_at":  "2026-12-17T14:45:16Z",
-    "version":  "2.3.30",
-    "file_name":  "DrNam_ApiProxy_Hub_v2.3.30.exe",
+    "updated_at":  "2026-12-17T15:45:36Z",
+    "version":  "2.3.31",
+    "file_name":  "DrNam_ApiProxy_Hub_v2.3.31.exe",
     "edition":  "full_hub",
     "app_id":  "APIPROXYHUB",
-    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.30/DrNam_ApiProxy_Hub_v2.3.30.exe",
-    "sha256":  "d27b2b3a34db20c9ec31c1f1f827cb5b1ce9aa6f45738dee033343e83f5dff43",
-    "file_size":  1801762,
-    "changelog":  "Nâng cấp luồng Tạo Ảnh/Video 2 tầng tự động (Hướng 3) cho Full Hub \u0026 ZCode Pro Mini:\n- Khung 🌐 Web trong AI Studio thêm đổi Profile tài khoản (👤 Acc 1..5 tách biệt hoàn toàn cookie đăng nhập Gemini Pro/Ultra \u0026 Muse.AI), nút mở nhanh ✨ Gemini / 🎬 Flow / 🎨 Muse.AI / 🧪 AI Studio, và tự động chuyển mọi file tải về vào \u003cthư mục dự án\u003e\\media_inbox\\ kèm nút 📥 Inbox + biến môi trường DRNAM_MEDIA_INBOX_DIR.\n- Skill ai-media-studio (media_tool.py) hỗ trợ trực tiếp Google Gemini API chính chủ (gemini-*-image, Imagen, Veo, xoay nhiều key qua GEMINI_API_KEY hoặc AP generativelanguage.googleapis.com trong Kho AP), tự xoay dự phòng qua nhiều AP ảnh/video khi AP chính báo 403, và tự chuyển tiếp mượt sang khung 🌐 Web (--web-fallback, web-request, watch-inbox, tự tạo media_brief.html có nút Copy Prompt 1 chạm và tự hứng file tải về lắp vào dự án)."
+    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.31/DrNam_ApiProxy_Hub_v2.3.31.exe",
+    "sha256":  "39da2da78b6c1e531cdeafc58a685fc18a5198e74aaf4b03035e4b60a2454f0d",
+    "file_size":  1818146,
+    "changelog":  "v2.3.31 (Gói A+B): Mix Đa Server trong 1 cổng (Định tuyến theo Model / Dự phòng / Chia tải) + Hot-Reload không cần tắt proxy; Thanh chip media_inbox tự hiện file mới tải từ Web (Gemini/Muse.AI) đưa thẳng vào chat Studio; Nâng cấp Kiểm tra máy mới (agent-browser, FFmpeg, edge-tts, Python PC Control); Vá deadlock ống log OpenCode, khóa CSRF + chống chạy file thực thi ở Studio Local API, khóa đồng bộ lưu hub_config.json và đồng bộ Core OTA cho chuông cập nhật."
 }
