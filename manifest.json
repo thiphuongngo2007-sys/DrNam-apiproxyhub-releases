@@ -1,11 +1,11 @@
 {
-    "updated_at":  "2026-12-18T04:31:45Z",
-    "version":  "2.3.33",
-    "file_name":  "DrNam_ApiProxy_Hub_v2.3.33.exe",
+    "updated_at":  "2026-12-18T09:59:15Z",
+    "version":  "2.3.34",
+    "file_name":  "DrNam_ApiProxy_Hub_v2.3.34.exe",
     "edition":  "full_hub",
     "app_id":  "APIPROXYHUB",
-    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.33/DrNam_ApiProxy_Hub_v2.3.33.exe",
-    "sha256":  "14173c239f827ec54a21dcc6e182b9ced5c3bbd1560d6f3ffe7e4f591c1d9810",
+    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.34/DrNam_ApiProxy_Hub_v2.3.34.exe",
+    "sha256":  "fc7535fafb147f72feeb81ee6d9ccb44ca246fe170456347ac671d5d94defa0a",
     "file_size":  1830434,
-    "changelog":  "v2.3.33: Nâng cấp [🔌 Muse / Local Gateway] thành Trình quản lý Muse Đa Tài Khoản song song (Acc 1..5 -\u003e cổng :8787..:8791 với 5 profile Chrome độc lập .muse-profile .. .muse-profile-acc5), nút [🔑 Đăng nhập Acc đang chọn] mở riêng từng profile, nút [▶ Bật các Acc đã tick] chạy song song nhiều cổng, và [⚡ Gắn vào Hub + Mix AP] hỗ trợ cả Chia tải song song (Load Balance) lẫn Dự phòng nối tiếp (Failover)."
+    "changelog":  "v2.3.34: Hoan thien ProtocolBridge Responses SSE tool-call (bo sung function_call_arguments.delta/done \u0026 custom_tool_call_input.delta/done) giup Pi, ZCode, Grok CLI va Codex chay tool Windows qua Muse-Chat-MCP / Local Gateway on dinh."
 }
