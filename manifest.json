@@ -1,11 +1,11 @@
 {
-    "updated_at":  "2026-12-18T10:17:12Z",
-    "version":  "2.3.35",
-    "file_name":  "DrNam_ApiProxy_Hub_v2.3.35.exe",
+    "updated_at":  "2026-12-18T11:21:03Z",
+    "version":  "2.3.36",
+    "file_name":  "DrNam_ApiProxy_Hub_v2.3.36.exe",
     "edition":  "full_hub",
     "app_id":  "APIPROXYHUB",
-    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.35/DrNam_ApiProxy_Hub_v2.3.35.exe",
-    "sha256":  "69d5657dd79206b52aa7e0813435639906a65a033a434880cdd9a8e1a51388c6",
+    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.36/DrNam_ApiProxy_Hub_v2.3.36.exe",
+    "sha256":  "285622da22493843c8ad31d9cbe25867661bc36a46288545b0c1bab1a65e18c6",
     "file_size":  1830434,
-    "changelog":  "v2.3.35: Sua triet de loi ZCode Studio bi ket Plan mode (Permission request failed khi ExitPlanMode) bang cach xu ly dung interaction/requestUserInput chuan Zod cje (tu dong duyet approve va chuyen sang trien khai/Agent)."
+    "changelog":  "v2.3.36: Them bo tu dong va khung SSE /v1/responses (NormalizeResponsesSseFrame) tu bu created_at, sequence_number, object, output, status, output_index cho cac relay thieu truong (nhu platform.beeknoee.com) de Grok CLI va Codex chay on dinh."
 }
