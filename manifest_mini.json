@@ -1,11 +1,11 @@
 {
-    "updated_at":  "2026-12-18T09:59:15Z",
-    "version":  "2.3.34",
-    "file_name":  "DrNam_ZCode_Pro_Mini_v2.3.34.exe",
+    "updated_at":  "2026-12-18T10:17:12Z",
+    "version":  "2.3.35",
+    "file_name":  "DrNam_ZCode_Pro_Mini_v2.3.35.exe",
     "edition":  "mini_zcode",
     "app_id":  "APIPROXYHUB",
-    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.34/DrNam_ZCode_Pro_Mini_v2.3.34.exe",
-    "sha256":  "e1c243ff00e8753c964dadfdfa101fc03cba47c1bd803d4910a868adebf42cae",
+    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.35/DrNam_ZCode_Pro_Mini_v2.3.35.exe",
+    "sha256":  "f120e6c3b6b19f38c710d0468430c82e54d3b91635993f72fbb8a7cdab639f74",
     "file_size":  1830446,
-    "changelog":  "v2.3.34: Hoan thien ProtocolBridge Responses SSE tool-call (bo sung function_call_arguments.delta/done \u0026 custom_tool_call_input.delta/done) giup Pi, ZCode, Grok CLI va Codex chay tool Windows qua Muse-Chat-MCP / Local Gateway on dinh."
+    "changelog":  "v2.3.35: Sua triet de loi ZCode Studio bi ket Plan mode (Permission request failed khi ExitPlanMode) bang cach xu ly dung interaction/requestUserInput chuan Zod cje (tu dong duyet approve va chuyen sang trien khai/Agent)."
 }
