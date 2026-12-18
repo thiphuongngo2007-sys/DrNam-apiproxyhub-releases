@@ -1,11 +1,11 @@
 {
-    "updated_at":  "2026-12-18T11:21:03Z",
-    "version":  "2.3.36",
-    "file_name":  "DrNam_ZCode_Pro_Mini_v2.3.36.exe",
+    "updated_at":  "2026-12-18T11:32:10Z",
+    "version":  "2.3.37",
+    "file_name":  "DrNam_ZCode_Pro_Mini_v2.3.37.exe",
     "edition":  "mini_zcode",
     "app_id":  "APIPROXYHUB",
-    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.36/DrNam_ZCode_Pro_Mini_v2.3.36.exe",
-    "sha256":  "c5d5d6e0195bfea75a9c7546c5c450bdf3d0ba8fff1542b9848e0be2e0df1bc9",
-    "file_size":  1830446,
-    "changelog":  "v2.3.36: Them bo tu dong va khung SSE /v1/responses (NormalizeResponsesSseFrame) tu bu created_at, sequence_number, object, output, status, output_index cho cac relay thieu truong (nhu platform.beeknoee.com) de Grok CLI va Codex chay on dinh."
+    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.37/DrNam_ZCode_Pro_Mini_v2.3.37.exe",
+    "sha256":  "3289d8283e50e1ad259fcb44358245e1c9b8414dc75e22d7f7662e59179358b0",
+    "file_size":  1834542,
+    "changelog":  "v2.3.37: Nang cap hop chon Model trong AI Studio thanh bo tim kiem model tuc thi (loc nhieu tu khoa, to sang ket qua, phim mui ten/Enter/Esc, ho tro tu nhap model) + bat goi y tim kiem nhanh cho o chon Model trong WinForms Hub."
 }
