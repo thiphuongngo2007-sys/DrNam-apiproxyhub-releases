@@ -1,11 +1,11 @@
 {
-    "updated_at":  "2026-12-18T11:32:10Z",
-    "version":  "2.3.37",
-    "file_name":  "DrNam_ApiProxy_Hub_v2.3.37.exe",
+    "updated_at":  "2026-12-18T14:02:54Z",
+    "version":  "2.3.38",
+    "file_name":  "DrNam_ApiProxy_Hub_v2.3.38.exe",
     "edition":  "full_hub",
     "app_id":  "APIPROXYHUB",
-    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.37/DrNam_ApiProxy_Hub_v2.3.37.exe",
-    "sha256":  "e5896027dd27089013e1267d294ee5827e2c211640e7d69cd43e36ebbd90ef73",
+    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.38/DrNam_ApiProxy_Hub_v2.3.38.exe",
+    "sha256":  "6ae6d29151817dd89f64b577da87b0fcda75b8ea25b87ea110fa3a7b90ff7df5",
     "file_size":  1834530,
-    "changelog":  "v2.3.37: Nang cap hop chon Model trong AI Studio thanh bo tim kiem model tuc thi (loc nhieu tu khoa, to sang ket qua, phim mui ten/Enter/Esc, ho tro tu nhap model) + bat goi y tim kiem nhanh cho o chon Model trong WinForms Hub."
+    "changelog":  "v2.3.38: Toi uu toan dien giao dien AI Studio (bo 2 nut lap tren thanh dau, chip mo nhanh OpenCode/Grok CLI khong con cut chu, noi cot Nhat ky phai het tran nut Xoa, loc gon rac object dump ZCode stderr thanh 1 dong, tu nang cap tieu de phien chat bo qua alo/hi, noi khung doc rong 1080px)."
 }
