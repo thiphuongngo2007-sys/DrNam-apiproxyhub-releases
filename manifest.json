@@ -1,11 +1,11 @@
 {
-    "updated_at":  "2026-12-18T01:17:27Z",
-    "version":  "2.3.32",
-    "file_name":  "DrNam_ApiProxy_Hub_v2.3.32.exe",
+    "updated_at":  "2026-12-18T04:31:45Z",
+    "version":  "2.3.33",
+    "file_name":  "DrNam_ApiProxy_Hub_v2.3.33.exe",
     "edition":  "full_hub",
     "app_id":  "APIPROXYHUB",
-    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.32/DrNam_ApiProxy_Hub_v2.3.32.exe",
-    "sha256":  "1c018ced6639192e2265b311169551f5fe06b80b0a48c0401442ed3ae3cb5837",
-    "file_size":  1826338,
-    "changelog":  "v2.3.32: Nút 1-click [🔌 Muse / Local Gateway] trong Kho AP \u0026 Key (tự dò \u0026 bật nền Muse-Chat-MCP :8787 hoặc kết nối Muse2Api Muse.exe + tự gắn vào Mix AP Failover chống cháy + nút bơm 10 model NVIDIA NIM mạnh); ProxyEngine hỗ trợ tự retry 502 tới 3 lần cho Local Gateway 1 key (giúp Muse2Api/Muse-Chat-MCP xoay tài khoản nội bộ tự động)."
+    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.33/DrNam_ApiProxy_Hub_v2.3.33.exe",
+    "sha256":  "14173c239f827ec54a21dcc6e182b9ced5c3bbd1560d6f3ffe7e4f591c1d9810",
+    "file_size":  1830434,
+    "changelog":  "v2.3.33: Nâng cấp [🔌 Muse / Local Gateway] thành Trình quản lý Muse Đa Tài Khoản song song (Acc 1..5 -\u003e cổng :8787..:8791 với 5 profile Chrome độc lập .muse-profile .. .muse-profile-acc5), nút [🔑 Đăng nhập Acc đang chọn] mở riêng từng profile, nút [▶ Bật các Acc đã tick] chạy song song nhiều cổng, và [⚡ Gắn vào Hub + Mix AP] hỗ trợ cả Chia tải song song (Load Balance) lẫn Dự phòng nối tiếp (Failover)."
 }
