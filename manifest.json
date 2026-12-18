@@ -1,11 +1,11 @@
 {
-    "updated_at":  "2026-12-18T11:21:03Z",
-    "version":  "2.3.36",
-    "file_name":  "DrNam_ApiProxy_Hub_v2.3.36.exe",
+    "updated_at":  "2026-12-18T11:32:10Z",
+    "version":  "2.3.37",
+    "file_name":  "DrNam_ApiProxy_Hub_v2.3.37.exe",
     "edition":  "full_hub",
     "app_id":  "APIPROXYHUB",
-    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.36/DrNam_ApiProxy_Hub_v2.3.36.exe",
-    "sha256":  "285622da22493843c8ad31d9cbe25867661bc36a46288545b0c1bab1a65e18c6",
-    "file_size":  1830434,
-    "changelog":  "v2.3.36: Them bo tu dong va khung SSE /v1/responses (NormalizeResponsesSseFrame) tu bu created_at, sequence_number, object, output, status, output_index cho cac relay thieu truong (nhu platform.beeknoee.com) de Grok CLI va Codex chay on dinh."
+    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.37/DrNam_ApiProxy_Hub_v2.3.37.exe",
+    "sha256":  "e5896027dd27089013e1267d294ee5827e2c211640e7d69cd43e36ebbd90ef73",
+    "file_size":  1834530,
+    "changelog":  "v2.3.37: Nang cap hop chon Model trong AI Studio thanh bo tim kiem model tuc thi (loc nhieu tu khoa, to sang ket qua, phim mui ten/Enter/Esc, ho tro tu nhap model) + bat goi y tim kiem nhanh cho o chon Model trong WinForms Hub."
 }
