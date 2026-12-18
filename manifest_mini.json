@@ -1,11 +1,11 @@
 {
-    "updated_at":  "2026-12-17T15:45:36Z",
-    "version":  "2.3.31",
-    "file_name":  "DrNam_ZCode_Pro_Mini_v2.3.31.exe",
+    "updated_at":  "2026-12-18T01:17:27Z",
+    "version":  "2.3.32",
+    "file_name":  "DrNam_ZCode_Pro_Mini_v2.3.32.exe",
     "edition":  "mini_zcode",
     "app_id":  "APIPROXYHUB",
-    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.31/DrNam_ZCode_Pro_Mini_v2.3.31.exe",
-    "sha256":  "25611e22d4ace996dc28598a685374933b3136a16053f603f9cb21a8f144d8d0",
-    "file_size":  1818158,
-    "changelog":  "v2.3.31 (Gói A+B): Mix Đa Server trong 1 cổng (Định tuyến theo Model / Dự phòng / Chia tải) + Hot-Reload không cần tắt proxy; Thanh chip media_inbox tự hiện file mới tải từ Web (Gemini/Muse.AI) đưa thẳng vào chat Studio; Nâng cấp Kiểm tra máy mới (agent-browser, FFmpeg, edge-tts, Python PC Control); Vá deadlock ống log OpenCode, khóa CSRF + chống chạy file thực thi ở Studio Local API, khóa đồng bộ lưu hub_config.json và đồng bộ Core OTA cho chuông cập nhật."
+    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.32/DrNam_ZCode_Pro_Mini_v2.3.32.exe",
+    "sha256":  "55604b431ce98ba04c43de54790ae24133c431d9374871d6ca425369358a8d5c",
+    "file_size":  1826350,
+    "changelog":  "v2.3.32: Nút 1-click [🔌 Muse / Local Gateway] trong Kho AP \u0026 Key (tự dò \u0026 bật nền Muse-Chat-MCP :8787 hoặc kết nối Muse2Api Muse.exe + tự gắn vào Mix AP Failover chống cháy + nút bơm 10 model NVIDIA NIM mạnh); ProxyEngine hỗ trợ tự retry 502 tới 3 lần cho Local Gateway 1 key (giúp Muse2Api/Muse-Chat-MCP xoay tài khoản nội bộ tự động)."
 }
