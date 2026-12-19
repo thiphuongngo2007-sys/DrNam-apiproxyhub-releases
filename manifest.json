@@ -1,11 +1,11 @@
 {
-    "updated_at":  "2026-12-18T14:02:54Z",
-    "version":  "2.3.38",
-    "file_name":  "DrNam_ApiProxy_Hub_v2.3.38.exe",
+    "updated_at":  "2026-12-19T06:30:51Z",
+    "version":  "2.3.39",
+    "file_name":  "DrNam_ApiProxy_Hub_v2.3.39.exe",
     "edition":  "full_hub",
     "app_id":  "APIPROXYHUB",
-    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.38/DrNam_ApiProxy_Hub_v2.3.38.exe",
-    "sha256":  "6ae6d29151817dd89f64b577da87b0fcda75b8ea25b87ea110fa3a7b90ff7df5",
-    "file_size":  1834530,
-    "changelog":  "v2.3.38: Toi uu toan dien giao dien AI Studio (bo 2 nut lap tren thanh dau, chip mo nhanh OpenCode/Grok CLI khong con cut chu, noi cot Nhat ky phai het tran nut Xoa, loc gon rac object dump ZCode stderr thanh 1 dong, tu nang cap tieu de phien chat bo qua alo/hi, noi khung doc rong 1080px)."
+    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.39/DrNam_ApiProxy_Hub_v2.3.39.exe",
+    "sha256":  "8089cf6c9af6f540e41ce8e26cf5617b65c36adb149cad32f67d91a75fabe682",
+    "file_size":  1838626,
+    "changelog":  "v2.3.39: Bo sung bo tu va ket thuc SSE khi upstream dong stream som / thieu finish_reason (BuildSyntheticResponsesEofFrames + Chat SSE EOF healer + ProtocolBridge early-EOF recovery), khac phuc loi ZCode bi gian doan lenh Bash (Model stream ended before a finish reason EOF)."
 }
