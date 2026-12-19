@@ -1,11 +1,11 @@
 {
-    "updated_at":  "2026-12-19T06:30:51Z",
-    "version":  "2.3.39",
-    "file_name":  "DrNam_ZCode_Pro_Mini_v2.3.39.exe",
+    "updated_at":  "2026-12-19T06:38:56Z",
+    "version":  "2.3.40",
+    "file_name":  "DrNam_ZCode_Pro_Mini_v2.3.40.exe",
     "edition":  "mini_zcode",
     "app_id":  "APIPROXYHUB",
-    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.39/DrNam_ZCode_Pro_Mini_v2.3.39.exe",
-    "sha256":  "8a7a4e2433b5fda15b03ef8117bfffe2a7d2137e47126d4710f29b272ec2e125",
+    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.40/DrNam_ZCode_Pro_Mini_v2.3.40.exe",
+    "sha256":  "82f60e9a078866792907c5f61cf86e3ad152f82449e3457693db3f9528281768",
     "file_size":  1838638,
-    "changelog":  "v2.3.39: Bo sung bo tu va ket thuc SSE khi upstream dong stream som / thieu finish_reason (BuildSyntheticResponsesEofFrames + Chat SSE EOF healer + ProtocolBridge early-EOF recovery), khac phuc loi ZCode bi gian doan lenh Bash (Model stream ended before a finish reason EOF)."
+    "changelog":  "v2.3.40: Sua tan goc loi ZCode Model stream ended before a finish reason EOF: tu dong bo sung response.usage (input_tokens, output_tokens) bat buoc theo schema Zod cua ZCode cho ca response.completed/incomplete tu relay lan ProtocolBridge + sua incomplete_details rong."
 }
