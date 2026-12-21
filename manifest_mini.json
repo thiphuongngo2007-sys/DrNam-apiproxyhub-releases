@@ -1,11 +1,11 @@
 {
-    "updated_at":  "2026-12-19T06:38:56Z",
-    "version":  "2.3.40",
-    "file_name":  "DrNam_ZCode_Pro_Mini_v2.3.40.exe",
+    "updated_at":  "2026-12-21T02:00:10Z",
+    "version":  "2.3.41",
+    "file_name":  "DrNam_ZCode_Pro_Mini_v2.3.41.exe",
     "edition":  "mini_zcode",
     "app_id":  "APIPROXYHUB",
-    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.40/DrNam_ZCode_Pro_Mini_v2.3.40.exe",
-    "sha256":  "82f60e9a078866792907c5f61cf86e3ad152f82449e3457693db3f9528281768",
-    "file_size":  1838638,
-    "changelog":  "v2.3.40: Sua tan goc loi ZCode Model stream ended before a finish reason EOF: tu dong bo sung response.usage (input_tokens, output_tokens) bat buoc theo schema Zod cua ZCode cho ca response.completed/incomplete tu relay lan ProtocolBridge + sua incomplete_details rong."
+    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.41/DrNam_ZCode_Pro_Mini_v2.3.41.exe",
+    "sha256":  "a79d7684a88c9bb487786e31dd9e31863e5b173bc19404cfa03b208d4e285cb9",
+    "file_size":  1842734,
+    "changelog":  "v2.3.41: Ra mat ban Dr.Nam Pi Pro Mini (ban Pi le sieu nhe 2K-5K token dau, cai san 4 AP mau LM Studio :1234 / Ollama :11434 / llama-server :8080 / Cloud API voi ChatCompletionsBridge \u0026 cua so 8/25 giu KV Cache, dung chung loi Core OTA \u0026 cap nhat song song cung Full Hub va ZCode Pro Mini)."
 }
