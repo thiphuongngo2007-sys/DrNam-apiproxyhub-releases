@@ -1,11 +1,11 @@
 {
-    "updated_at":  "2026-12-22T04:00:37Z",
-    "version":  "2.3.42",
-    "file_name":  "DrNam_ZCode_Pro_Mini_v2.3.42.exe",
+    "updated_at":  "2026-12-22T15:07:08Z",
+    "version":  "2.3.43",
+    "file_name":  "DrNam_ZCode_Pro_Mini_v2.3.43.exe",
     "edition":  "mini_zcode",
     "app_id":  "APIPROXYHUB",
-    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.42/DrNam_ZCode_Pro_Mini_v2.3.42.exe",
-    "sha256":  "0eb28ed17aee3a56f9a55b5e22f9272b07257f5c7c82cbb16218ed9faebee458",
+    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.43/DrNam_ZCode_Pro_Mini_v2.3.43.exe",
+    "sha256":  "dd6ef2bf0b6db4b6ed38480f7173c5dcc824886310d0035f324d4832e7e0bf23",
     "file_size":  1846830,
-    "changelog":  "Kho Skill v2.3.42: Nâng cấp bộ nhập Skill đệ quy (tới 8 tầng, hỗ trợ trọn vẹn thư mục/ZIP GitHub nhiều cấp, .claude/.agents, file .skill chuẩn Claude/skills.sh, file .md rời và kéo thả trực tiếp); tự bỏ thuộc tính ReadOnly khi ghi đè; ưu tiên bản mới nhất giữa ~/.agents/skills và ~/.gemini/config/skills; tự động chọn/cuộn tới skill vừa nhập và hỏi đồng bộ 1-click sang IDE/CLI."
+    "changelog":  "v2.3.43: Gỡ hoàn toàn kiểm tra bản quyền \u0026 heartbeat trên Dr.Nam Pi Pro Mini để chạy 100% offline/local không bao giờ văng khi rớt mạng (vẫn giữ cập nhật 1-click qua GitHub manifest_pi.json); đồng thời bổ sung cơ chế gia hạn offline-grace (48h) cho nhịp heartbeat định kỳ trên Full Hub \u0026 ZCode Pro Mini để không bị đá văng khi mạng chập chờn tạm thời."
 }
