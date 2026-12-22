@@ -1,11 +1,11 @@
 {
-    "updated_at":  "2026-12-21T02:00:10Z",
-    "version":  "2.3.41",
-    "file_name":  "DrNam_ZCode_Pro_Mini_v2.3.41.exe",
+    "updated_at":  "2026-12-22T04:00:37Z",
+    "version":  "2.3.42",
+    "file_name":  "DrNam_ZCode_Pro_Mini_v2.3.42.exe",
     "edition":  "mini_zcode",
     "app_id":  "APIPROXYHUB",
-    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.41/DrNam_ZCode_Pro_Mini_v2.3.41.exe",
-    "sha256":  "a79d7684a88c9bb487786e31dd9e31863e5b173bc19404cfa03b208d4e285cb9",
-    "file_size":  1842734,
-    "changelog":  "v2.3.41: Ra mat ban Dr.Nam Pi Pro Mini (ban Pi le sieu nhe 2K-5K token dau, cai san 4 AP mau LM Studio :1234 / Ollama :11434 / llama-server :8080 / Cloud API voi ChatCompletionsBridge \u0026 cua so 8/25 giu KV Cache, dung chung loi Core OTA \u0026 cap nhat song song cung Full Hub va ZCode Pro Mini)."
+    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.42/DrNam_ZCode_Pro_Mini_v2.3.42.exe",
+    "sha256":  "0eb28ed17aee3a56f9a55b5e22f9272b07257f5c7c82cbb16218ed9faebee458",
+    "file_size":  1846830,
+    "changelog":  "Kho Skill v2.3.42: Nâng cấp bộ nhập Skill đệ quy (tới 8 tầng, hỗ trợ trọn vẹn thư mục/ZIP GitHub nhiều cấp, .claude/.agents, file .skill chuẩn Claude/skills.sh, file .md rời và kéo thả trực tiếp); tự bỏ thuộc tính ReadOnly khi ghi đè; ưu tiên bản mới nhất giữa ~/.agents/skills và ~/.gemini/config/skills; tự động chọn/cuộn tới skill vừa nhập và hỏi đồng bộ 1-click sang IDE/CLI."
 }
