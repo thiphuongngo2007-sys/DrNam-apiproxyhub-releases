@@ -1,11 +1,11 @@
 {
-    "updated_at":  "2026-12-26T01:24:59Z",
-    "version":  "2.3.44",
-    "file_name":  "DrNam_ZCode_Pro_Mini_v2.3.44.exe",
+    "updated_at":  "2026-12-26T12:09:20Z",
+    "version":  "2.3.45",
+    "file_name":  "DrNam_ZCode_Pro_Mini_v2.3.45.exe",
     "edition":  "mini_zcode",
     "app_id":  "APIPROXYHUB",
-    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.44/DrNam_ZCode_Pro_Mini_v2.3.44.exe",
-    "sha256":  "5b3b688289c8fdec7aa1ead98a4c56e48640306ef80c6a3ab748213bfa1d16fc",
+    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.45/DrNam_ZCode_Pro_Mini_v2.3.45.exe",
+    "sha256":  "e4315b3fb5f373eaf4ca3fb5d1c87da616cf80fe79e6ea5b56b666ed6f7c0990",
     "file_size":  1859118,
-    "changelog":  "Kho AP \u0026 Key v2.3.44: Thêm tính năng Xuất / Nhập AP \u0026 API Key chuyển máy 1-click (nút 📤 Xuất AP, 📥 Nhập AP, chuột phải xuất lẻ từng AP, kéo thả file và Copy/Dán Clipboard); hỗ trợ mã hóa mật khẩu AES-256-GCM (.drnam-ap) hoặc JSON thường (.drnam-ap.json), tự đọc được cả hub_config.json / proxy_config.json cũ, gộp thông minh chống trùng key và tự mở khóa Key dùng chung khi chuyển chéo giữa Full Hub ↔ ZCode Mini ↔ Pi Mini."
+    "changelog":  "v2.3.45: Vá lỗi Codex Desktop 0.180+ không hiện danh sách model (chỉ hiện Custom) do thiếu các trường ModelInfo mới (support_verbosity, experimental_supported_tools, truncation_policy, supports_parallel_tool_calls...); tự động nâng cấp \u0026 đồng bộ client_version động cho models_cache.json và endpoint /v1/models?client_version=..., hỗ trợ đủ danh sách model kể cả khi bật Mix Đa Server."
 }
