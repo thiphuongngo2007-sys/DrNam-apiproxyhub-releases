@@ -1,11 +1,11 @@
 {
-    "updated_at":  "2026-12-22T15:07:08Z",
-    "version":  "2.3.43",
-    "file_name":  "DrNam_Pi_Pro_Mini_v2.3.43.exe",
+    "updated_at":  "2026-12-26T01:24:59Z",
+    "version":  "2.3.44",
+    "file_name":  "DrNam_Pi_Pro_Mini_v2.3.44.exe",
     "edition":  "mini_pi",
     "app_id":  "APIPROXYHUB",
-    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.43/DrNam_Pi_Pro_Mini_v2.3.43.exe",
-    "sha256":  "f5e872c8b1232073e894be27f4fdc8275538e6c8c1722db5da372655d8e84bd7",
-    "file_size":  2678261,
-    "changelog":  "v2.3.43: Gỡ hoàn toàn kiểm tra bản quyền \u0026 heartbeat trên Dr.Nam Pi Pro Mini để chạy 100% offline/local không bao giờ văng khi rớt mạng (vẫn giữ cập nhật 1-click qua GitHub manifest_pi.json); đồng thời bổ sung cơ chế gia hạn offline-grace (48h) cho nhịp heartbeat định kỳ trên Full Hub \u0026 ZCode Pro Mini để không bị đá văng khi mạng chập chờn tạm thời."
+    "download_url":  "https://github.com/thiphuongngo2007-sys/DrNam-apiproxyhub-releases/releases/download/v2.3.44/DrNam_Pi_Pro_Mini_v2.3.44.exe",
+    "sha256":  "f3fe8969ca1c81925a82f1d10a00f666871a66981a5b87ca6d5f2539cb63e075",
+    "file_size":  2756085,
+    "changelog":  "Kho AP \u0026 Key v2.3.44: Thêm tính năng Xuất / Nhập AP \u0026 API Key chuyển máy 1-click (nút 📤 Xuất AP, 📥 Nhập AP, chuột phải xuất lẻ từng AP, kéo thả file và Copy/Dán Clipboard); hỗ trợ mã hóa mật khẩu AES-256-GCM (.drnam-ap) hoặc JSON thường (.drnam-ap.json), tự đọc được cả hub_config.json / proxy_config.json cũ, gộp thông minh chống trùng key và tự mở khóa Key dùng chung khi chuyển chéo giữa Full Hub ↔ ZCode Mini ↔ Pi Mini."
 }
